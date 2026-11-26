@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite the software and accompanying preprint."
+title: "When Deep Hedging Meets a Strong Classical Baseline"
+type: software
+version: 2.0.0
+date-released: 2026-09-04
+license: MIT
+authors:
+  - family-names: "Research Contributor"
+    given-names: "Anonymous"
+abstract: "A multi-seed Double DQN benchmark for transaction-cost-aware option hedging with exact delta, tuned no-trade-band, regime-switch, and jump-diffusion comparisons."
+keywords:
+  - reinforcement learning
+  - derivative hedging
+  - deep hedging
+  - transaction costs
+  - option replication
+
