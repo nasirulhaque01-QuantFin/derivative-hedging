@@ -1,0 +1,21 @@
+scenario,focal_policy,baseline,metric,estimate,ci_low,ci_high,probability_focal_better,n_paths
+GBM low 10%,DQN median ensemble,Exact delta,squared_pnl,0.1243354982658007,0.10816753817546425,0.1405333429135121,0.0,5000
+GBM low 10%,DQN median ensemble,Exact delta,transaction_cost,-0.13944239726518248,-0.1415843275365204,-0.1372747541098632,1.0,5000
+GBM low 10%,DQN median ensemble,Delta band 0.050,squared_pnl,0.22770477920220028,0.21367306579666456,0.24184447933672487,0.0,5000
+GBM low 10%,DQN median ensemble,Delta band 0.050,transaction_cost,0.019661487802051993,0.018015172578181117,0.02130548354237886,0.0,5000
+GBM base 20%,DQN median ensemble,Exact delta,squared_pnl,0.09180688613911213,0.07428982990479288,0.10972854910493633,0.0,5000
+GBM base 20%,DQN median ensemble,Exact delta,transaction_cost,-0.09013634129012146,-0.09210866924667294,-0.08814000223209296,1.0,5000
+GBM base 20%,DQN median ensemble,Delta band 0.050,squared_pnl,0.13861835605742484,0.12363110858383022,0.15476595681723626,0.0,5000
+GBM base 20%,DQN median ensemble,Delta band 0.050,transaction_cost,0.07007025452909502,0.06866451478330048,0.07146951308243803,0.0,5000
+GBM high 35%,DQN median ensemble,Exact delta,squared_pnl,0.18325974796413075,0.15503568652737992,0.2127278498363191,0.0,5000
+GBM high 35%,DQN median ensemble,Exact delta,transaction_cost,-0.04624356729408757,-0.04753866652263183,-0.04494220241995669,1.0,5000
+GBM high 35%,DQN median ensemble,Delta band 0.050,squared_pnl,0.018958104910124847,-0.01884309962484877,0.057110498206997394,0.201,5000
+GBM high 35%,DQN median ensemble,Delta band 0.050,transaction_cost,0.11492147041478465,0.11334957119242459,0.11654813063977165,0.0,5000
+OOD volatility switch,DQN median ensemble,Exact delta,squared_pnl,-0.26852996013825925,-0.35079578923412963,-0.1899279639682982,1.0,5000
+OOD volatility switch,DQN median ensemble,Exact delta,transaction_cost,-0.10183964400457644,-0.10350698386655062,-0.10016044734302788,1.0,5000
+OOD volatility switch,DQN median ensemble,Delta band 0.050,squared_pnl,0.5702018771485353,0.48263305670505463,0.649179572597768,0.0,5000
+OOD volatility switch,DQN median ensemble,Delta band 0.050,transaction_cost,0.08258972417178957,0.08077792310806477,0.08421527251656155,0.0,5000
+OOD Merton jumps,DQN median ensemble,Exact delta,squared_pnl,-0.2663639668355824,-0.4233162872658612,-0.11911710151416377,1.0,5000
+OOD Merton jumps,DQN median ensemble,Exact delta,transaction_cost,-0.085179427375461,-0.08715294727138416,-0.08339598089143412,1.0,5000
+OOD Merton jumps,DQN median ensemble,Delta band 0.050,squared_pnl,0.15811307449104983,0.043061653210510954,0.2747519921611458,0.003,5000
+OOD Merton jumps,DQN median ensemble,Delta band 0.050,transaction_cost,0.06862448828909237,0.06726164481438315,0.0700945366584757,0.0,5000

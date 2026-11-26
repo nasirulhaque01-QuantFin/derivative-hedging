@@ -1,7 +1,31 @@
+# Local Python and editor files
+.venv/
+venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
-.venv/
-output/checkpoints/*.npz
-tmp/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
 
+# Local credentials and development history
+.env
+.env.*
+*.pem
+*.key
+*.log
+.codex/
+.claude/
+chat_logs/
+
+/output/checkpoints/
+/output/results/
+/output/resume_smoke/
+/output/smoke/
+/output/conference/checkpoints/
